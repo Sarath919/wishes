@@ -1,0 +1,26 @@
+<html>
+<head>
+    <title>Dynamic Greeting</title>
+</head>
+<body>
+
+<h2>Dynamic Greeting</h2>
+<p id="message"></p>
+
+<script>
+    let hour = new Date().getHours();
+    let greeting;
+
+    if (hour < 12) {
+        greeting = "Good Morning!";
+    } else if (hour < 18) {
+        greeting = "Good Afternoon!";
+    } else {
+        greeting = "Good Evening!";
+    }
+
+    document.getElementById("message").innerHTML = greeting;
+</script>
+
+</body>
+</html>
